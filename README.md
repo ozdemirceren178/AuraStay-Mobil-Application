@@ -1,4 +1,4 @@
-# 🚌 BusGo – Mobile Bus Travel App
+# 🚌 AuraStay – Mobile Bus Travel App
 
 BusGo is a cross-platform mobile application designed to provide a user-friendly bus travel experience.
 
