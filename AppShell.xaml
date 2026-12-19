@@ -1,0 +1,54 @@
+<Shell xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+       xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+       xmlns:pages="clr-namespace:AuraStay_MobilApp.Pages"
+       x:Class="AuraStay_MobilApp.AppShell"
+       FlyoutBehavior="Disabled">
+
+    <!-- BAŞLANGIÇ: Splash -->
+    <ShellContent
+        Route="SplashPage"
+        ContentTemplate="{DataTemplate pages:SplashPage}"
+        Shell.TabBarIsVisible="False" />
+
+    <!-- GİRİŞ -->
+    <ShellContent
+        Route="LoginPage"
+        ContentTemplate="{DataTemplate pages:LoginPage}"
+        Shell.TabBarIsVisible="False" />
+ 
+    <!-- YÜKLENİYOR EKRANI -->
+    <ShellContent
+        Route="AccountLoadingPage"
+        ContentTemplate="{DataTemplate pages:AccountLoadingPage}"
+        Shell.TabBarIsVisible="False" />
+
+    <!-- HOŞGELDİNİZ EKRANI -->
+    <ShellContent
+     Route="LoginSuccessPage"
+     ContentTemplate="{DataTemplate pages:LoginSuccessPage}"
+     Shell.TabBarIsVisible="False" />
+
+
+    <!-- ANA SAYFA -->
+    <ShellContent
+        Route="HomePage"
+        ContentTemplate="{DataTemplate pages:HomePage}"
+        Shell.TabBarIsVisible="False" />
+
+    <!-- DİĞER TAB SAYFALARI -->
+    <ShellContent
+        Route="MyTripsPage"
+        ContentTemplate="{DataTemplate pages:MyTripsPage}"
+        Shell.TabBarIsVisible="False" />
+
+    <ShellContent
+        Route="FavoritesPage"
+        ContentTemplate="{DataTemplate pages:FavoritesPage}"
+        Shell.TabBarIsVisible="False" />
+
+    <ShellContent
+        Route="ProfilePage"
+        ContentTemplate="{DataTemplate pages:ProfilePage}"
+        Shell.TabBarIsVisible="False" />
+
+</Shell>
